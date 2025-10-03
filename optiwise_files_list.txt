@@ -1,0 +1,22 @@
+# OptiWise Project Files Export
+# Core Application Files:
+app_simple.py
+data_models.py
+optimization_core_fixed.py
+optimization_global.py
+optimization_advanced.py
+parsers_csv.py
+report_generators.py
+utils.py
+
+# Configuration Files:
+pyproject.toml
+FORMAT_REQUIREMENTS.md
+
+# Sample Data Files:
+sample_cutlist.csv
+sample_core_materials.csv
+sample_laminates.csv
+sample_import_format_parts.csv
+sample_import_format_core_materials.csv
+sample_import_format_laminates.csv
